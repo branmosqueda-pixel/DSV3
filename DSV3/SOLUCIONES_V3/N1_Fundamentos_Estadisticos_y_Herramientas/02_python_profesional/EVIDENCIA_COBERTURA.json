@@ -1,0 +1,13 @@
+{
+  "module": "02_python_profesional",
+  "level": "N1_Fundamentos_Estadisticos_y_Herramientas",
+  "title": "Python profesional para datos",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N1_Fundamentos_Estadisticos_y_Herramientas/02_python_profesional/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 2315,
+  "fit_calls": 0,
+  "assertions": 2,
+  "sha256": "136b02bcb05e92310bfa8fdcbecab49cfa2d03caf2b3343d5d16e05baaf1b10e",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

@@ -1,0 +1,13 @@
+{
+  "module": "06_eda_visualizacion",
+  "level": "N1_Fundamentos_Estadisticos_y_Herramientas",
+  "title": "EDA y visualización explicativa",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N1_Fundamentos_Estadisticos_y_Herramientas/06_eda_visualizacion/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1588,
+  "fit_calls": 0,
+  "assertions": 1,
+  "sha256": "d38dc8c9cf65a5dd7f32862dab05f33ec536d6875ab78badfed0c64dcea0678d",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

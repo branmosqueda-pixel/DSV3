@@ -1,0 +1,29 @@
+{
+  "module": "04_api_docker",
+  "level": "N6_MLOps_Cloud_y_Data_Engineering",
+  "title": "APIs, FastAPI y Docker",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N6_MLOps_Cloud_y_Data_Engineering/04_api_docker/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 4165,
+  "fit_calls": 1,
+  "assertions": 6,
+  "sha256": "7d001ec6f69cfd98402759901ff7a46fc65b03dfcdd6b83ab1a1d579fd555480",
+  "required_tokens": [
+    "FastAPI",
+    "BaseModel",
+    "TestClient",
+    "Dockerfile",
+    "lifespan",
+    "/predict",
+    "X-Request-ID"
+  ],
+  "required_tokens_found": {
+    "FastAPI": true,
+    "BaseModel": true,
+    "TestClient": true,
+    "Dockerfile": true,
+    "lifespan": true,
+    "/predict": true,
+    "X-Request-ID": true
+  }
+}

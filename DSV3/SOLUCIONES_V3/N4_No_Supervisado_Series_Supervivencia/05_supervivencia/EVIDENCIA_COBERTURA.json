@@ -1,0 +1,25 @@
+{
+  "module": "05_supervivencia",
+  "level": "N4_No_Supervisado_Series_Supervivencia",
+  "title": "Análisis de supervivencia",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N4_No_Supervisado_Series_Supervivencia/05_supervivencia/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 2439,
+  "fit_calls": 3,
+  "assertions": 2,
+  "sha256": "6b73c37749167b62a26ec54d6703200733ef587fdc074660c65809c58476acee",
+  "required_tokens": [
+    "KaplanMeierFitter",
+    "logrank_test",
+    "CoxPHFitter",
+    "check_assumptions",
+    "predict_survival_function"
+  ],
+  "required_tokens_found": {
+    "KaplanMeierFitter": true,
+    "logrank_test": true,
+    "CoxPHFitter": true,
+    "check_assumptions": true,
+    "predict_survival_function": true
+  }
+}

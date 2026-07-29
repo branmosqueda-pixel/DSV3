@@ -1,0 +1,13 @@
+{
+  "module": "03_series_fundamentos",
+  "level": "N4_No_Supervisado_Series_Supervivencia",
+  "title": "Series de tiempo: estructura y validación",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N4_No_Supervisado_Series_Supervivencia/03_series_fundamentos/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1407,
+  "fit_calls": 0,
+  "assertions": 1,
+  "sha256": "2f10b28756a4c0be2f57dda5559da65b923c4a0b6cbff1d501f7dfe910d23a73",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

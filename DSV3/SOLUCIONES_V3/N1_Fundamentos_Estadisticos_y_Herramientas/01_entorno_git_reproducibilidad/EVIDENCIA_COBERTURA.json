@@ -1,0 +1,13 @@
+{
+  "module": "01_entorno_git_reproducibilidad",
+  "level": "N1_Fundamentos_Estadisticos_y_Herramientas",
+  "title": "Entorno, terminal, Git y reproducibilidad",
+  "exercise_count": 0,
+  "solution_notebook": "SOLUCIONES_V3/N1_Fundamentos_Estadisticos_y_Herramientas/01_entorno_git_reproducibilidad/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1739,
+  "fit_calls": 0,
+  "assertions": 4,
+  "sha256": "3ac159a24c8f858785e6c4199b25d48782d366baa424ed97ec2b819141e048e9",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

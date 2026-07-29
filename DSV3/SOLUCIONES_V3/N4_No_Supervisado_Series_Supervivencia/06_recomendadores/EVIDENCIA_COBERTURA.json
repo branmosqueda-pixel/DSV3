@@ -1,0 +1,13 @@
+{
+  "module": "06_recomendadores",
+  "level": "N4_No_Supervisado_Series_Supervivencia",
+  "title": "Sistemas de recomendación",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N4_No_Supervisado_Series_Supervivencia/06_recomendadores/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1687,
+  "fit_calls": 0,
+  "assertions": 1,
+  "sha256": "13b92b6f8c11e6cecd6c79b75c9bf75ee8b9a2dff88018f1a04b0ff4d4e0534f",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

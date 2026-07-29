@@ -1,0 +1,13 @@
+{
+  "module": "02_regresion_predictiva",
+  "level": "N3_Machine_Learning_Supervisado",
+  "title": "Regresión predictiva",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N3_Machine_Learning_Supervisado/02_regresion_predictiva/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1726,
+  "fit_calls": 1,
+  "assertions": 1,
+  "sha256": "03c7564ab1c1259b3cd0ed8d22e1bb2f34d658b44b79683a3662d0e8c02f4cb2",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

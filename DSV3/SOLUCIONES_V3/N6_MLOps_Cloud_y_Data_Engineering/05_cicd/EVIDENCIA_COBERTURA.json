@@ -1,0 +1,13 @@
+{
+  "module": "05_cicd",
+  "level": "N6_MLOps_Cloud_y_Data_Engineering",
+  "title": "CI/CD y automatización",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N6_MLOps_Cloud_y_Data_Engineering/05_cicd/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1637,
+  "fit_calls": 0,
+  "assertions": 2,
+  "sha256": "12088a79c41d7b85a233eb082f2eb2b3d852b1b9e8a3ae3690212af8273a419a",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

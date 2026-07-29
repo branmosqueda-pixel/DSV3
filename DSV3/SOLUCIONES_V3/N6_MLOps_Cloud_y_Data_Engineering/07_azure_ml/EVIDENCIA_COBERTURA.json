@@ -1,0 +1,13 @@
+{
+  "module": "07_azure_ml",
+  "level": "N6_MLOps_Cloud_y_Data_Engineering",
+  "title": "Azure Machine Learning y comparación cloud",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N6_MLOps_Cloud_y_Data_Engineering/07_azure_ml/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1979,
+  "fit_calls": 0,
+  "assertions": 2,
+  "sha256": "918f6c100848d00399ebd116b248286923a56f07af8f8f3d7bde2be37b7ed95d",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

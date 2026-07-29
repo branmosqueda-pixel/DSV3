@@ -1,0 +1,13 @@
+{
+  "module": "03_numpy_pandas_calidad",
+  "level": "N1_Fundamentos_Estadisticos_y_Herramientas",
+  "title": "NumPy, pandas y calidad de datos",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N1_Fundamentos_Estadisticos_y_Herramientas/03_numpy_pandas_calidad/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1992,
+  "fit_calls": 0,
+  "assertions": 3,
+  "sha256": "5e2e182fffed82395a4153b870c7e83f686d4b6d9fa4a143acc7ba6274e9dcaa",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

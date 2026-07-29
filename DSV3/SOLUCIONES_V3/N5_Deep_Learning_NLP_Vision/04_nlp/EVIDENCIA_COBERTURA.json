@@ -1,0 +1,13 @@
+{
+  "module": "04_nlp",
+  "level": "N5_Deep_Learning_NLP_Vision",
+  "title": "NLP clásico y redes para texto",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N5_Deep_Learning_NLP_Vision/04_nlp/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1629,
+  "fit_calls": 1,
+  "assertions": 1,
+  "sha256": "f64d6bb1ef72087d6565845964b83d961f4e18cd7b5ca6e1901b0c3d28ebca9d",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

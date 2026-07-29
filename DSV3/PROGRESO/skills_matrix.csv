@@ -1,0 +1,10 @@
+skill,baseline,target_n1,target_n2,target_n3,target_n4,target_n5,target_n6,target_n7,evidence
+Python engineering,1,3,3,4,4,4,5,5,
+SQL and modeling,2,4,4,4,4,4,5,5,
+Statistics,1,3,5,5,5,5,5,5,
+Supervised ML,0,0,1,5,5,5,5,5,
+Unsupervised and forecasting,0,0,0,2,5,5,5,5,
+Deep learning,0,0,0,0,1,5,5,5,
+MLOps and cloud,0,1,1,2,2,3,5,5,
+Causal inference,0,1,3,3,3,3,4,5,
+Communication and leadership,2,3,3,4,4,4,4,5,

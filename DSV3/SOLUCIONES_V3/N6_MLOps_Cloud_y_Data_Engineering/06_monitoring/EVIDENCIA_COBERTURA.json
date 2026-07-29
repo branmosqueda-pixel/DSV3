@@ -1,0 +1,13 @@
+{
+  "module": "06_monitoring",
+  "level": "N6_MLOps_Cloud_y_Data_Engineering",
+  "title": "Monitoreo, drift y observabilidad",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N6_MLOps_Cloud_y_Data_Engineering/06_monitoring/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1753,
+  "fit_calls": 0,
+  "assertions": 1,
+  "sha256": "b3dbf8b8c4162c6b939e9b188f57c6f955e6c3f0d1935efcdd0c239916fe0acb",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

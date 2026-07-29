@@ -1,0 +1,13 @@
+{
+  "module": "03_clasificacion",
+  "level": "N3_Machine_Learning_Supervisado",
+  "title": "Clasificación y probabilidades",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N3_Machine_Learning_Supervisado/03_clasificacion/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 2062,
+  "fit_calls": 1,
+  "assertions": 1,
+  "sha256": "d998cf2a49d1c5d0322c5b7468a2e77400ebab34175e192667a51e05cb096a5f",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

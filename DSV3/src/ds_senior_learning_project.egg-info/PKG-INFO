@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: ds-senior-learning-project
+Version: 3.0.0
+Summary: Utilities and exercises for a V3 professional 24-month Data Scientist Senior path
+Requires-Python: <3.12,>=3.11
+License-File: LICENSE
+Requires-Dist: numpy<3,>=1.26
+Requires-Dist: pandas<3,>=2.1
+Requires-Dist: scikit-learn<2,>=1.4
+Dynamic: license-file

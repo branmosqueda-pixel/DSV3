@@ -1,0 +1,25 @@
+{
+  "module": "08_capstone_senior",
+  "level": "N7_Diferenciadores_Senior",
+  "title": "Capstone senior y defensa",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N7_Diferenciadores_Senior/08_capstone_senior/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 2805,
+  "fit_calls": 1,
+  "assertions": 2,
+  "sha256": "f0cd3100f6686bdacb159f58376ec7616f6a1da1f27025ec43d3c4ad23263da8",
+  "required_tokens": [
+    "baseline",
+    "model",
+    "decision",
+    "artifact",
+    "risk"
+  ],
+  "required_tokens_found": {
+    "baseline": true,
+    "model": true,
+    "decision": true,
+    "artifact": true,
+    "risk": true
+  }
+}

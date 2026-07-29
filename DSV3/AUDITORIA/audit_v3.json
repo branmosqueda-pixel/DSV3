@@ -1,0 +1,16 @@
+{
+  "version": "3.0",
+  "root": "DSV3",
+  "modules": 46,
+  "module_notebooks": 46,
+  "solution_notebooks": 46,
+  "theory_files": 184,
+  "total_theory_words": 226177,
+  "minimum_theory_words_per_module": 4031,
+  "maximum_theory_words_per_module": 6955,
+  "file_count": 2204,
+  "max_internal_path_characters": 121,
+  "failures": [],
+  "warnings": [],
+  "status": "PASS"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "03_vision",
+  "level": "N5_Deep_Learning_NLP_Vision",
+  "title": "Visión por computadora y transferencia",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N5_Deep_Learning_NLP_Vision/03_vision/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 2091,
+  "fit_calls": 0,
+  "assertions": 1,
+  "sha256": "408e7c8ff40532e248fbcf3f4dbfe6c7a20ac31a03c0c8eb840eba5fcb988ded",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

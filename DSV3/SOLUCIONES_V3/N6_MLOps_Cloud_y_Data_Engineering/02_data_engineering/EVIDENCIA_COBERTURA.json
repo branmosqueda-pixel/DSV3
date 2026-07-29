@@ -1,0 +1,13 @@
+{
+  "module": "02_data_engineering",
+  "level": "N6_MLOps_Cloud_y_Data_Engineering",
+  "title": "Pipelines, Polars, DuckDB y Spark",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N6_MLOps_Cloud_y_Data_Engineering/02_data_engineering/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1671,
+  "fit_calls": 0,
+  "assertions": 3,
+  "sha256": "650fd1a1dad05489c6e2709f0f9ddce44ee9c5148c57ddb2de2c8f630a74f93e",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

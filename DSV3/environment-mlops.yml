@@ -1,0 +1,17 @@
+name: ds-senior-mlops
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - docker-py
+  - pip:
+      - mlflow>=2.12,<4
+      - fastapi>=0.110,<1
+      - uvicorn[standard]>=0.29,<1
+      - pydantic>=2.7,<3
+      - evidently>=0.4,<1
+      - azure-ai-ml>=1.16,<2
+      - azure-identity>=1.16,<2
+      - azure-storage-blob>=12.20,<13
+      - pyspark>=3.5,<4

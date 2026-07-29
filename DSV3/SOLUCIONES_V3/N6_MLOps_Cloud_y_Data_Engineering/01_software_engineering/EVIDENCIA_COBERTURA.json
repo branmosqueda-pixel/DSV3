@@ -1,0 +1,13 @@
+{
+  "module": "01_software_engineering",
+  "level": "N6_MLOps_Cloud_y_Data_Engineering",
+  "title": "Ingeniería de software para ML",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N6_MLOps_Cloud_y_Data_Engineering/01_software_engineering/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1868,
+  "fit_calls": 0,
+  "assertions": 3,
+  "sha256": "a289f14b2f3c9db7df0524774b4cf73fa48c34cf061ffb7bb0a5a0ed36a1140a",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

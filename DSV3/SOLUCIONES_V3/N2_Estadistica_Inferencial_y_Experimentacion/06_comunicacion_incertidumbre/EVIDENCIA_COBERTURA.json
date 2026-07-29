@@ -1,0 +1,13 @@
+{
+  "module": "06_comunicacion_incertidumbre",
+  "level": "N2_Estadistica_Inferencial_y_Experimentacion",
+  "title": "Comunicación de incertidumbre y decisiones",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N2_Estadistica_Inferencial_y_Experimentacion/06_comunicacion_incertidumbre/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1725,
+  "fit_calls": 0,
+  "assertions": 1,
+  "sha256": "cc267bf78fc1b4cfa50ab05dfdb62ee45bf385a39a6c41bac93b99ab268e8d31",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

@@ -1,0 +1,7 @@
+DS Senior V3 — extracción en Windows
+
+1. Extrae este ZIP directamente en una ruta corta, por ejemplo C:\DSV3 o D:\DSV3.
+2. Evita carpetas profundas como Descargas\Cursos\Proyectos\...
+3. La raíz interna del ZIP es DSV3 y las rutas se mantuvieron cortas.
+4. Abre la carpeta DSV3 en VS Code y comienza por README.md.
+5. Si Windows aún muestra un límite de ruta, utiliza 7-Zip o habilita LongPathsEnabled y reinicia.

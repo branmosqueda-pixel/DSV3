@@ -1,0 +1,13 @@
+{
+  "module": "05_matematicas_ds",
+  "level": "N1_Fundamentos_Estadisticos_y_Herramientas",
+  "title": "Álgebra, cálculo y optimización para Data Science",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N1_Fundamentos_Estadisticos_y_Herramientas/05_matematicas_ds/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1384,
+  "fit_calls": 0,
+  "assertions": 2,
+  "sha256": "1c7526843a073cdec0e79bae55a0c9fca14cfe58643a6043aee7ef37c784bafc",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

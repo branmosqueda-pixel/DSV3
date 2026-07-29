@@ -1,0 +1,17 @@
+.conda/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+mlruns/
+artifacts/
+models/*.pkl
+models/*.joblib
+.env
+.DS_Store
+Thumbs.db
+*.log
+*.zip

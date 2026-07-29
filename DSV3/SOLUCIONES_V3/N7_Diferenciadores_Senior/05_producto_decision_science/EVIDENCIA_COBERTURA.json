@@ -1,0 +1,23 @@
+{
+  "module": "05_producto_decision_science",
+  "level": "N7_Diferenciadores_Senior",
+  "title": "Producto, negocio y decision science",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N7_Diferenciadores_Senior/05_producto_decision_science/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1961,
+  "fit_calls": 0,
+  "assertions": 1,
+  "sha256": "878120b2c3f715bb662d91b5636606f114de9de6675eb3e996692fee5295c348",
+  "required_tokens": [
+    "expected",
+    "threshold",
+    "metric",
+    "decision"
+  ],
+  "required_tokens_found": {
+    "expected": true,
+    "threshold": true,
+    "metric": true,
+    "decision": true
+  }
+}

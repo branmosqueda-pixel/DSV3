@@ -1,0 +1,13 @@
+{
+  "module": "06_responsible_dl",
+  "level": "N5_Deep_Learning_NLP_Vision",
+  "title": "IA responsable en modelos profundos",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N5_Deep_Learning_NLP_Vision/06_responsible_dl/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 2022,
+  "fit_calls": 1,
+  "assertions": 1,
+  "sha256": "16b36649344b04e39ef067ed7cdc8c5a6dfc7f2dc97f6dbb69898206bc8e6f5a",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

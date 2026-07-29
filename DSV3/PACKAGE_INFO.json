@@ -1,0 +1,14 @@
+{
+  "project": "Data Scientist Senior — Ruta V3 profesional",
+  "version": "3.0",
+  "levels": 7,
+  "weeks": 104,
+  "modules": 46,
+  "theory_files": 184,
+  "theory_words": 226177,
+  "example_notebooks": 46,
+  "solution_notebooks": 46,
+  "file_count_before_manifest": 2202,
+  "max_internal_path_characters": 121,
+  "recommended_extract_path": "C:/DSV3"
+}

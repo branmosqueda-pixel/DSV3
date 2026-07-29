@@ -1,0 +1,27 @@
+{
+  "module": "01_inferencia_causal",
+  "level": "N7_Diferenciadores_Senior",
+  "title": "Inferencia causal aplicada",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N7_Diferenciadores_Senior/01_inferencia_causal/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 3060,
+  "fit_calls": 6,
+  "assertions": 1,
+  "sha256": "761c8b90d5f3d98c0dd33493c50991e241a3a5ac9272546989d822321cd5d271",
+  "required_tokens": [
+    "LogisticRegression",
+    "WLS",
+    "smd_before",
+    "smd_after",
+    "interaction",
+    "cov_type='cluster'"
+  ],
+  "required_tokens_found": {
+    "LogisticRegression": true,
+    "WLS": true,
+    "smd_before": true,
+    "smd_after": true,
+    "interaction": true,
+    "cov_type='cluster'": true
+  }
+}

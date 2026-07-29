@@ -1,0 +1,13 @@
+{
+  "module": "04_preprocesamiento_features",
+  "level": "N3_Machine_Learning_Supervisado",
+  "title": "Preprocesamiento y feature engineering",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N3_Machine_Learning_Supervisado/04_preprocesamiento_features/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1806,
+  "fit_calls": 1,
+  "assertions": 2,
+  "sha256": "d74ea385f2ff98e0b26e215ec374fcaf8da669a260a826e548325bf91ec3383b",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

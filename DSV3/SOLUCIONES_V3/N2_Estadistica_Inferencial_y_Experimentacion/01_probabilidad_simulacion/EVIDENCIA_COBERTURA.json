@@ -1,0 +1,13 @@
+{
+  "module": "01_probabilidad_simulacion",
+  "level": "N2_Estadistica_Inferencial_y_Experimentacion",
+  "title": "Probabilidad, distribuciones y simulación",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N2_Estadistica_Inferencial_y_Experimentacion/01_probabilidad_simulacion/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1360,
+  "fit_calls": 0,
+  "assertions": 2,
+  "sha256": "8336da4293352e0888121e19b396a190f12f9e0efaef7c63a2f88330ffa416b5",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

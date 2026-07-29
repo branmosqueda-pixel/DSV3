@@ -1,0 +1,23 @@
+{
+  "module": "06_liderazgo_tecnico",
+  "level": "N7_Diferenciadores_Senior",
+  "title": "Liderazgo técnico y revisión",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N7_Diferenciadores_Senior/06_liderazgo_tecnico/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1864,
+  "fit_calls": 0,
+  "assertions": 1,
+  "sha256": "0c86a4eb9a281346b63a66dd967063016ccfd19f95f17e1753b67b0033ed87a3",
+  "required_tokens": [
+    "RFC",
+    "rubric",
+    "postmortem",
+    "priority"
+  ],
+  "required_tokens_found": {
+    "RFC": true,
+    "rubric": true,
+    "postmortem": true,
+    "priority": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "module": "02_muestreo_estimacion",
+  "level": "N2_Estadistica_Inferencial_y_Experimentacion",
+  "title": "Muestreo, estimadores e intervalos de confianza",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N2_Estadistica_Inferencial_y_Experimentacion/02_muestreo_estimacion/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1703,
+  "fit_calls": 0,
+  "assertions": 1,
+  "sha256": "f13135cf05301b17360474e346855d83a15ec5794be31c4ddcf5c6c091c134e5",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

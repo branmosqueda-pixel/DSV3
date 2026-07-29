@@ -1,0 +1,13 @@
+{
+  "module": "01_flujo_ml_leakage",
+  "level": "N3_Machine_Learning_Supervisado",
+  "title": "Flujo de ML, baselines y data leakage",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N3_Machine_Learning_Supervisado/01_flujo_ml_leakage/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 2183,
+  "fit_calls": 2,
+  "assertions": 1,
+  "sha256": "b1ff349e77870ab987ad01d86df9e348a152e42404786bc174446cd958b6960f",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

@@ -1,0 +1,23 @@
+{
+  "module": "04_gobernanza_seguridad",
+  "level": "N7_Diferenciadores_Senior",
+  "title": "Gobernanza, privacidad, seguridad y riesgo",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N7_Diferenciadores_Senior/04_gobernanza_seguridad/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1951,
+  "fit_calls": 0,
+  "assertions": 1,
+  "sha256": "58a1d8b648402af9e4747ffb84ceb2fa0317a1a4a942ab4f5d4c6cd7e63facb2",
+  "required_tokens": [
+    "model_card",
+    "risk",
+    "security",
+    "data_card"
+  ],
+  "required_tokens_found": {
+    "model_card": true,
+    "risk": true,
+    "security": true,
+    "data_card": true
+  }
+}

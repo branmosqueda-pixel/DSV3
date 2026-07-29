@@ -1,0 +1,13 @@
+{
+  "module": "05_embeddings_transfer",
+  "level": "N5_Deep_Learning_NLP_Vision",
+  "title": "Embeddings y transferencia",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N5_Deep_Learning_NLP_Vision/05_embeddings_transfer/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 2329,
+  "fit_calls": 0,
+  "assertions": 1,
+  "sha256": "7ae2aa5bd9bab27343979697b1fa377d84f2c7521be3128ad4083a0267037aea",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

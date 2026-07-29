@@ -1,0 +1,7 @@
+metric,value
+rows,60000.0
+columns,14.0
+transactions,60000.0
+net_sales,24759867.89
+missing_cells,50896.0
+duplicate_rows,0.0

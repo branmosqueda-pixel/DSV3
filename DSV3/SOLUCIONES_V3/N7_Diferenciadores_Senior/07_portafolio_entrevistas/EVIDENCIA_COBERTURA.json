@@ -1,0 +1,13 @@
+{
+  "module": "07_portafolio_entrevistas",
+  "level": "N7_Diferenciadores_Senior",
+  "title": "Portafolio, entrevistas y comunicación",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N7_Diferenciadores_Senior/07_portafolio_entrevistas/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1788,
+  "fit_calls": 0,
+  "assertions": 1,
+  "sha256": "7ec9ea294f96cc2b74eeb196ce1e8df74ac2398d4d7dc33eed4bc318785a5d75",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

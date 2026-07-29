@@ -1,0 +1,13 @@
+{
+  "module": "04_sql_modelado",
+  "level": "N1_Fundamentos_Estadisticos_y_Herramientas",
+  "title": "SQL, SQLite, DuckDB y modelado analítico",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N1_Fundamentos_Estadisticos_y_Herramientas/04_sql_modelado/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1659,
+  "fit_calls": 0,
+  "assertions": 2,
+  "sha256": "58cde9f64fed8c42030e4febcc848589bb8cede05050dd4610651a9ccbdfc1ac",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

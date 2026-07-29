@@ -1,0 +1,13 @@
+{
+  "module": "05_validacion_metricas",
+  "level": "N3_Machine_Learning_Supervisado",
+  "title": "Validación, métricas, desbalance y selección",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N3_Machine_Learning_Supervisado/05_validacion_metricas/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1454,
+  "fit_calls": 0,
+  "assertions": 1,
+  "sha256": "f930483c3494500b206bc87758740f7d2e9f85c44a4b84b0cb033105193778cb",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

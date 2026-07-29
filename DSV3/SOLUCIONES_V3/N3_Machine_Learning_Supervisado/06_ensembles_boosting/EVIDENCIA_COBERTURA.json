@@ -1,0 +1,29 @@
+{
+  "module": "06_ensembles_boosting",
+  "level": "N3_Machine_Learning_Supervisado",
+  "title": "Ensembles, XGBoost y LightGBM",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N3_Machine_Learning_Supervisado/06_ensembles_boosting/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 3397,
+  "fit_calls": 4,
+  "assertions": 2,
+  "sha256": "cd235232f571b06c1605654742eff203cf2ea709dc080ccc44b6e15e964f2a99",
+  "required_tokens": [
+    "XGBClassifier",
+    "LGBMClassifier",
+    "RandomForestClassifier",
+    ".fit(",
+    "early_stopping",
+    "latency_ms_1000",
+    "joblib.dump"
+  ],
+  "required_tokens_found": {
+    "XGBClassifier": true,
+    "LGBMClassifier": true,
+    "RandomForestClassifier": true,
+    ".fit(": true,
+    "early_stopping": true,
+    "latency_ms_1000": true,
+    "joblib.dump": true
+  }
+}

@@ -1,0 +1,13 @@
+LICENSE
+README.md
+pyproject.toml
+src/ds_senior/__init__.py
+src/ds_senior/data_quality.py
+src/ds_senior/modeling.py
+src/ds_senior_learning_project.egg-info/PKG-INFO
+src/ds_senior_learning_project.egg-info/SOURCES.txt
+src/ds_senior_learning_project.egg-info/dependency_links.txt
+src/ds_senior_learning_project.egg-info/requires.txt
+src/ds_senior_learning_project.egg-info/top_level.txt
+tests/test_data_quality.py
+tests/test_modeling.py

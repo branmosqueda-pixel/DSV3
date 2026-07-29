@@ -1,0 +1,13 @@
+{
+  "module": "05_diseno_experimentos",
+  "level": "N2_Estadistica_Inferencial_y_Experimentacion",
+  "title": "Diseño experimental, potencia y A/B testing",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N2_Estadistica_Inferencial_y_Experimentacion/05_diseno_experimentos/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1531,
+  "fit_calls": 0,
+  "assertions": 1,
+  "sha256": "b5550db458768158d176125eca6a5a75ce612351aae176962091d71d2f25e466",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

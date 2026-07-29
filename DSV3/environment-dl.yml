@@ -1,0 +1,21 @@
+name: ds-senior-dl
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy>=1.26,<3
+  - pandas>=2.1,<3
+  - jupyterlab>=4,<5
+  - matplotlib>=3.8,<4
+  - scikit-learn>=1.4,<2
+  - pillow>=10,<13
+  - pip:
+      # Instala torch/torchvision con el comando específico recomendado en
+      # https://pytorch.org/get-started/locally/ para tu driver y CUDA.
+      - mlflow>=2.12,<4
+      - tensorboard>=2.16,<3
+      - transformers>=4.40,<6
+      - sentence-transformers>=3,<6
+      - datasets>=2.19,<5
+      - captum>=0.7,<1

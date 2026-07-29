@@ -1,0 +1,9 @@
+{
+  "input": "DATOS\\clean\\wine_transactions_clean.csv",
+  "sha256": "e43c324d037095b07f4f49c99ce6fdc1bc27900c21b1af9cb380e06338401e7a",
+  "versions": {
+    "python": "3.11.15",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "pandas": "2.3.3"
+  }
+}

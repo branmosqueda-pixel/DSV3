@@ -1,0 +1,13 @@
+{
+  "module": "01_pytorch_tensores",
+  "level": "N5_Deep_Learning_NLP_Vision",
+  "title": "PyTorch, tensores y autograd",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N5_Deep_Learning_NLP_Vision/01_pytorch_tensores/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1300,
+  "fit_calls": 0,
+  "assertions": 1,
+  "sha256": "c9b356e6eb9404d1fce8566b36a3a2a2ee72e070068c53a1137db57ff921d3f9",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

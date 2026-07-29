@@ -1,0 +1,13 @@
+{
+  "module": "03_pruebas_hipotesis",
+  "level": "N2_Estadistica_Inferencial_y_Experimentacion",
+  "title": "Pruebas de hipótesis y tamaño de efecto",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N2_Estadistica_Inferencial_y_Experimentacion/03_pruebas_hipotesis/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1657,
+  "fit_calls": 0,
+  "assertions": 1,
+  "sha256": "e79a07b11b896107a815d7d140c46216145cf8d320f920cfd60576d95d16d2a1",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

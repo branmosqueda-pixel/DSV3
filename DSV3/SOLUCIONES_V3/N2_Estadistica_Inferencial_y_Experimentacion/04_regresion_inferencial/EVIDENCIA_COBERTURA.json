@@ -1,0 +1,13 @@
+{
+  "module": "04_regresion_inferencial",
+  "level": "N2_Estadistica_Inferencial_y_Experimentacion",
+  "title": "Regresión inferencial, ANOVA y diagnósticos",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N2_Estadistica_Inferencial_y_Experimentacion/04_regresion_inferencial/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1414,
+  "fit_calls": 1,
+  "assertions": 2,
+  "sha256": "e8f49f81bfaffe0db464a7a44b1da4ee45912a6306132e7a6b9cfda850f3e9cc",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

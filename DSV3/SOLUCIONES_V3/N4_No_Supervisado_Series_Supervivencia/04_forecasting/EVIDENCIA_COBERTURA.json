@@ -1,0 +1,13 @@
+{
+  "module": "04_forecasting",
+  "level": "N4_No_Supervisado_Series_Supervivencia",
+  "title": "Forecasting estadístico y Prophet",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N4_No_Supervisado_Series_Supervivencia/04_forecasting/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1669,
+  "fit_calls": 1,
+  "assertions": 1,
+  "sha256": "3e5cad10cf8c767058f6ecf20c34daebfa822543614d3153c26d6f3681502147",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

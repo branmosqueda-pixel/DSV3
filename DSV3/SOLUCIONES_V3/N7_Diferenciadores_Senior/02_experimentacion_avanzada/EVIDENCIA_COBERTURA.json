@@ -1,0 +1,13 @@
+{
+  "module": "02_experimentacion_avanzada",
+  "level": "N7_Diferenciadores_Senior",
+  "title": "Experimentación avanzada",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N7_Diferenciadores_Senior/02_experimentacion_avanzada/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1931,
+  "fit_calls": 1,
+  "assertions": 1,
+  "sha256": "8df1c218d52e063b8763589133a41e9ad12c6f8c277c7d8f96c940eacaa2b911",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

@@ -1,0 +1,13 @@
+{
+  "module": "01_clustering_segmentacion",
+  "level": "N4_No_Supervisado_Series_Supervivencia",
+  "title": "Clustering y segmentación",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N4_No_Supervisado_Series_Supervivencia/01_clustering_segmentacion/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1628,
+  "fit_calls": 0,
+  "assertions": 1,
+  "sha256": "a1c1f5329b3eea589dee1e78401617c2cba4908bba445f3224a515af5671791a",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

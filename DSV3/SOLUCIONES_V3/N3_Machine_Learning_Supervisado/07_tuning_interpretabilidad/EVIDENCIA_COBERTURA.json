@@ -1,0 +1,13 @@
+{
+  "module": "07_tuning_interpretabilidad",
+  "level": "N3_Machine_Learning_Supervisado",
+  "title": "Optimización, SHAP e interpretabilidad",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N3_Machine_Learning_Supervisado/07_tuning_interpretabilidad/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1869,
+  "fit_calls": 1,
+  "assertions": 1,
+  "sha256": "85e91f6e745ff28074d39e0f074c93018e8c801277b6195d3c73ab31aec31785",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

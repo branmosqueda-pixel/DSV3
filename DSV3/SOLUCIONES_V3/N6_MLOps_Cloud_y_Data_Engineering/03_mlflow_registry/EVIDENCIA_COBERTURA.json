@@ -1,0 +1,13 @@
+{
+  "module": "03_mlflow_registry",
+  "level": "N6_MLOps_Cloud_y_Data_Engineering",
+  "title": "Tracking, artefactos y registro con MLflow",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N6_MLOps_Cloud_y_Data_Engineering/03_mlflow_registry/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1836,
+  "fit_calls": 1,
+  "assertions": 1,
+  "sha256": "4644b523d361223460a4d4b6b8efc587ab405871673ddff31389a06a79d0c68d",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

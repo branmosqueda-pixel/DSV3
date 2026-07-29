@@ -1,0 +1,23 @@
+{
+  "module": "03_ml_system_design",
+  "level": "N7_Diferenciadores_Senior",
+  "title": "Diseño de sistemas de ML",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N7_Diferenciadores_Senior/03_ml_system_design/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 2034,
+  "fit_calls": 0,
+  "assertions": 2,
+  "sha256": "0e42a970e078e3bc2621356afa0461bfd3ccc2fd3da58fbd0b90f742fb7ffd6f",
+  "required_tokens": [
+    "FMEA",
+    "availability",
+    "latency",
+    "architecture"
+  ],
+  "required_tokens_found": {
+    "FMEA": true,
+    "availability": true,
+    "latency": true,
+    "architecture": true
+  }
+}

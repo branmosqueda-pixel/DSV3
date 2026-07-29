@@ -1,0 +1,13 @@
+{
+  "module": "02_pca_anomalias",
+  "level": "N4_No_Supervisado_Series_Supervivencia",
+  "title": "PCA, reducción dimensional y anomalías",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N4_No_Supervisado_Series_Supervivencia/02_pca_anomalias/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 1459,
+  "fit_calls": 2,
+  "assertions": 2,
+  "sha256": "769505ebab0fd78c870aa99cece65095ce24d868a54a6c87bd071742f488ff38",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}

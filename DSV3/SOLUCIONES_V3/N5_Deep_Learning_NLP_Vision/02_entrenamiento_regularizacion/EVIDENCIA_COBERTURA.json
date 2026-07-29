@@ -1,0 +1,13 @@
+{
+  "module": "02_entrenamiento_regularizacion",
+  "level": "N5_Deep_Learning_NLP_Vision",
+  "title": "Entrenamiento, regularización y diagnóstico",
+  "exercise_count": 9,
+  "solution_notebook": "SOLUCIONES_V3/N5_Deep_Learning_NLP_Vision/02_entrenamiento_regularizacion/SOLUCION_EJECUTABLE.ipynb",
+  "code_characters": 2074,
+  "fit_calls": 1,
+  "assertions": 1,
+  "sha256": "c7dd5465190966c0bb1f12f1660cba3c29a0b76e99c4b403f2251a20d05890f5",
+  "required_tokens": [],
+  "required_tokens_found": {}
+}
